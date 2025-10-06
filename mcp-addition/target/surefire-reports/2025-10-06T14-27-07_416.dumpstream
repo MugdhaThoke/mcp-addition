@@ -1,0 +1,5 @@
+# Created at 2025-10-06T14:27:08.150
+Boot Manifest-JAR contains absolute paths in classpath 'D:\VSCODE\MCP_java\mcp-addition\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
